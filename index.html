@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkinCheck | ดูแลสุขภาพผิว</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🌿 SkinCheck</h2>
+  <p>Learn your skin. Care for yourself.</p>
+</header>
+
+<section class="hero">
+  <h1>เข้าใจผิวของคุณ<br>เริ่มต้นดูแลได้ง่าย ๆ</h1>
+  <p>เรียนรู้และสังเกตอาการผื่นเบื้องต้น</p>
+  <a href="#assessment" class="button">เริ่มประเมินอาการ</a>
+</section>
+
+<section id="assessment">
+  <h2>แบบประเมินอาการผิวหนัง</h2>
+  <p>ตอบคำถามตามอาการที่สังเกตได้</p>
+
+  <form id="skinForm">
+    <label>1. คุณมีอาการอะไร?</label>
+    <select id="symptom" required>
+      <option value="">เลือกอาการ</option>
+      <option>คัน</option>
+      <option>แสบ</option>
+      <option>เจ็บ</option>
+      <option>ไม่มีอาการ</option>
+    </select>
+
+    <label>2. ลักษณะผื่นเป็นอย่างไร?</label>
+    <select id="appearance" required>
+      <option value="">เลือกลักษณะ</option>
+      <option>ผื่นแดง</option>
+      <option>ตุ่มเล็ก</option>
+      <option>ผื่นนูน</option>
+      <option>ผิวแห้งลอก</option>
+      <option>เป็นวง</option>
+      <option>ไม่แน่ใจ</option>
+    </select>
+
+    <label>3. ผื่นเกิดบริเวณใด?</label>
+    <select id="location" required>
+      <option value="">เลือกบริเวณ</option>
+      <option>ใบหน้า</option>
+      <option>แขน</option>
+      <option>ขา</option>
+      <option>ลำตัว</option>
+      <option>หลายบริเวณ</option>
+    </select>
+
+    <label>4. เริ่มมีอาการมานานเท่าใด?</label>
+    <select id="duration" required>
+      <option value="">เลือกระยะเวลา</option>
+      <option>น้อยกว่า 1 วัน</option>
+      <option>1-3 วัน</option>
+      <option>4-7 วัน</option>
+      <option>มากกว่า 1 สัปดาห์</option>
+    </select>
+
+    <label>5. มีอาการอื่นร่วมด้วยหรือไม่?</label>
+    <select id="other" required>
+      <option value="">เลือกคำตอบ</option>
+      <option>ไม่มี</option>
+      <option>มีไข้</option>
+      <option>ผื่นลามเร็ว</option>
+      <option>มีอาการอื่น</option>
+    </select>
+
+    <button type="submit" class="button">
+      ดูผลการประเมิน
+    </button>
+  </form>
+
+  <div id="result"></div>
+</section>
+
+<section class="knowledge">
+  <h2>ความรู้เกี่ยวกับผื่นผิวหนัง</h2>
+  <article>🌸 ผื่นภูมิแพ้ผิวหนัง</article>
+  <article>🍃 ผื่นแพ้สัมผัส</article>
+  <article>☁️ ลมพิษ</article>
+  <article>🌿 ผดร้อน</article>
+</section>
+
+<section class="warning">
+  <h3>⚠️ ข้อควรระวัง</h3>
+  <p>
+    เว็บไซต์นี้ให้ข้อมูลเพื่อการศึกษาเท่านั้น
+    ไม่สามารถวินิจฉัยโรคได้
+  </p>
+  <p>
+    หากหายใจลำบากหรือใบหน้า ริมฝีปาก หรือลิ้นบวม
+    ให้ขอความช่วยเหลือฉุกเฉินทันที โทร 1669
+  </p>
+</section>
+
+<footer>
+  <h3>SkinCheck 🌿</h3>
+  <p>Learn your skin. Care for yourself.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
